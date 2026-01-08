@@ -1,0 +1,26 @@
+initiative_id,name,cost,growth,risk,dependencies,category,priority
+DT-001,Cloud Data Lake,5200000,850,0.4,,Infrastructure,High
+DT-002,ML Recommendation Engine,3800000,1200,0.6,DT-001,AI/ML,High
+DT-003,Mobile App Redesign,2500000,950,0.2,,Customer Experience,High
+DT-004,Legacy CRM Migration,4100000,650,0.55,DT-001,Modernization,Medium
+DT-005,Real-time Analytics Platform,2800000,1100,0.45,DT-001,Analytics,High
+DT-006,Customer Data Platform,3200000,980,0.5,DT-001,Data Management,High
+DT-007,Inventory Optimization AI,2100000,880,0.4,DT-002,AI/ML,Medium
+DT-008,Store IoT Sensors,1800000,720,0.35,,Infrastructure,Low
+DT-009,Personalization Engine,2600000,1050,0.5,DT-002|DT-006,Customer Experience,High
+DT-010,Supply Chain Visibility,3400000,890,0.4,,Operations,Medium
+DT-011,Employee Self-Service Portal,950000,420,0.2,,HR,Low
+DT-012,Predictive Maintenance,1600000,760,0.45,DT-001,AI/ML,Medium
+DT-013,Omnichannel Integration,3900000,1150,0.55,DT-003,Customer Experience,High
+DT-014,API Management Platform,1200000,580,0.3,DT-001,Infrastructure,Medium
+DT-015,Fraud Detection System,2200000,920,0.5,DT-002,Security,High
+DT-016,Dynamic Pricing Engine,1900000,1080,0.55,DT-002,Revenue,High
+DT-017,Warehouse Robotics,5600000,850,0.6,,Operations,Medium
+DT-018,Voice Commerce,1100000,680,0.45,DT-003,Customer Experience,Low
+DT-019,Sustainability Dashboard,780000,450,0.25,DT-001,ESG,Low
+DT-020,AR Shopping Experience,3100000,990,0.65,DT-003,Customer Experience,Medium
+DT-021,Smart Assortment Planning,1700000,820,0.4,DT-005,Merchandising,Medium
+DT-022,Last-Mile Delivery Optimization,2400000,880,0.45,,Operations,Medium
+DT-023,Customer Churn Prediction,1300000,940,0.4,DT-002|DT-006,AI/ML,High
+DT-024,Real-time Inventory Sync,1500000,710,0.35,DT-001,Infrastructure,Medium
+DT-025,Social Commerce Platform,2000000,1020,0.5,DT-003,Customer Experience,Medium

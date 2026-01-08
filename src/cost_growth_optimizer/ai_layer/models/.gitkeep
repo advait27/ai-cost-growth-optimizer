@@ -1,0 +1,18 @@
+# AI Models Directory
+
+This directory stores trained machine learning models.
+
+Files in this directory are git-ignored (see `.gitignore`).
+
+## Expected Models
+
+- `growth_model.joblib` - LightGBM model for growth prediction
+- `risk_model.joblib` - XGBoost model for risk prediction
+
+## Training Models
+
+Use the training script to create new models:
+
+```bash
+python scripts/train_models.py --data data/historical.csv --output src/cost_growth_optimizer/ai_layer/models/
+```

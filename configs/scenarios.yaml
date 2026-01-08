@@ -1,0 +1,37 @@
+# Pre-defined scenario templates
+scenarios:
+  - name: "Conservative"
+    description: "Low risk, cost-focused approach"
+    params:
+      budget: 800000
+      max_risk: 30
+      alpha: 0.7
+      beta: 1.0
+      gamma: 0.8
+      
+  - name: "Balanced"
+    description: "Balanced growth and cost control"
+    params:
+      budget: 1000000
+      max_risk: 50
+      alpha: 1.0
+      beta: 0.5
+      gamma: 0.3
+      
+  - name: "Aggressive Growth"
+    description: "Growth maximization, higher risk tolerance"
+    params:
+      budget: 1500000
+      max_risk: 70
+      alpha: 1.5
+      beta: 0.3
+      gamma: 0.2
+      
+  - name: "Cost Cutting"
+    description: "Minimize spend while maintaining minimum growth"
+    params:
+      budget: 600000
+      max_risk: 40
+      alpha: 0.5
+      beta: 1.5
+      gamma: 0.5

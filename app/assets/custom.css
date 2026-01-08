@@ -1,0 +1,63 @@
+/* Custom Streamlit Theme */
+
+/* Main container */
+.main {
+    padding: 2rem;
+}
+
+/* Headers */
+h1 {
+    color: #1f77b4;
+    font-weight: 700;
+}
+
+h2 {
+    color: #333;
+    margin-top: 2rem;
+    border-bottom: 2px solid #1f77b4;
+    padding-bottom: 0.5rem;
+}
+
+/* Metric cards */
+.metric-card {
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    padding: 1.5rem;
+    border-radius: 10px;
+    border-left: 5px solid #1f77b4;
+    margin-bottom: 1rem;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* Buttons */
+.stButton>button {
+    border-radius: 5px;
+    font-weight: 600;
+    transition: all 0.3s;
+}
+
+.stButton>button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* Sidebar */
+.css-1d391kg {
+    background-color: #f8f9fa;
+}
+
+/* DataFrames */
+.dataframe {
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+/* Expander */
+.streamlit-expanderHeader {
+    background-color: #f0f2f6;
+    border-radius: 5px;
+}
+
+/* Progress bars */
+.stProgress > div > div {
+    background-color: #1f77b4;
+}

@@ -1,0 +1,51 @@
+id,name,category,base_cost,effort,priority,is_growth_initiative,G
+1,Cloud Infrastructure Migration,Infrastructure,450000,12,2.5,0,120000
+2,AI Customer Support Pilot,Digital Transformation,120000,5,2.0,1,850000
+3,Q3 Marketing Blitz,Market Expansion,200000,4,1.8,1,500000
+4,Legacy ERP Decommissioning,Cost Reduction,150000,8,1.5,0,320000
+5,New Mobile App Launch,Product Innovation,350000,15,3.0,1,1200000
+6,Supply Chain Automation,Process Optimization,280000,10,2.2,0,450000
+7,Employee Upskilling Program,Infrastructure,80000,3,1.2,0,150000
+8,European Market Entry,Market Expansion,600000,20,3.0,1,2100000
+9,Data Warehouse Modernization,Infrastructure,180000,6,1.5,0,220000
+10,Chatbot V2.0,Digital Transformation,95000,4,1.8,1,380000
+11,Office Energy Efficiency,Cost Reduction,45000,2,1.0,0,90000
+12,B2B Sales Platform,Product Innovation,420000,14,2.8,1,1500000
+13,HR System Integration,Process Optimization,110000,5,1.4,0,180000
+14,Cybersecurity Audit Fixes,Infrastructure,90000,3,2.9,0,50000
+15,Direct-to-Consumer Channel,Market Expansion,300000,12,2.6,1,950000
+16,Vendor Consolidation,Cost Reduction,60000,4,1.5,0,240000
+17,Blockchain Pilot,Digital Transformation,150000,7,1.2,1,100000
+18,Customer Loyalty Program,Product Innovation,220000,9,2.4,1,880000
+19,Warehouse Robotics,Process Optimization,550000,18,2.7,0,760000
+20,Remote Work Tooling,Infrastructure,125000,4,2.1,0,300000
+21,Social Media Influencer Campaign,Market Expansion,180000,5,1.9,1,620000
+22,Legacy Code Refactoring,Infrastructure,200000,10,1.6,0,110000
+23,Predictive Maintenance System,Digital Transformation,320000,11,2.5,1,940000
+24,Outsourcing Non-Core Ops,Cost Reduction,90000,6,1.4,0,350000
+25,NextGen VR Experience,Product Innovation,480000,16,2.2,1,1800000
+26,Automated Invoicing,Process Optimization,75000,3,1.7,0,210000
+27,Global Compliance Audit,Infrastructure,140000,5,2.8,0,80000
+28,Asian Market Feasibility Study,Market Expansion,85000,3,1.3,1,150000
+29,Serverless Architecture,Digital Transformation,210000,8,2.0,0,420000
+30,Customer Churn Prediction,Digital Transformation,130000,6,2.3,1,580000
+31,Travel Expense Policy Update,Cost Reduction,20000,1,1.1,0,120000
+32,Subscription Model Transition,Product Innovation,400000,15,3.0,1,1900000
+33,Inventory Management AI,Process Optimization,260000,9,2.4,0,520000
+34,Network Bandwidth Upgrade,Infrastructure,160000,4,1.5,0,90000
+35,South America Expansion,Market Expansion,520000,17,2.7,1,1400000
+36,Paperless Office Initiative,Cost Reduction,30000,2,1.2,0,75000
+37,Smart IoT Sensors,Product Innovation,290000,10,2.1,1,890000
+38,CRM Data Cleanup,Process Optimization,50000,3,1.4,0,110000
+39,Disaster Recovery Site,Infrastructure,340000,8,2.8,0,60000
+40,Voice Search Optimization,Digital Transformation,110000,5,1.9,1,340000
+41,Procurement AI Assistant,Cost Reduction,170000,7,2.2,0,480000
+42,Gamified User Onboarding,Product Innovation,195000,6,2.5,1,670000
+43,Annual Strategy Retreat,Infrastructure,60000,2,1.5,0,100000
+44,Competitor Analysis 2026,Market Expansion,45000,2,1.8,1,90000
+45,Real-time Analytics Dashboard,Digital Transformation,240000,9,2.4,1,720000
+46,Energy Contract Renegotiation,Cost Reduction,15000,1,1.3,0,180000
+47,Freemium Tier Launch,Product Innovation,130000,5,2.6,1,550000
+48,Logistics Route Optimizer,Process Optimization,210000,8,2.3,0,630000
+49,Single Sign-On (SSO),Infrastructure,85000,4,2.0,0,200000
+50,Podcast Sponsorship Series,Market Expansion,150000,5,1.7,1,410000

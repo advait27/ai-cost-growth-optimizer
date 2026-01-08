@@ -1,0 +1,21 @@
+id,name,category,base_cost,effort,priority,is_growth_initiative,description,G,C,R,E,P
+1,Initiative 01,Cost Reduction,95851.13,16.6,2.84,False,Strategic initiative focused on Product Innovation,174020.40255530883,92652.8023846336,0.3437371344001835,16.6,2.84
+2,Initiative 02,Process Optimization,126060.56,7.5,1.18,False,Strategic initiative focused on Digital Transformation,386868.6173757343,117987.59259920692,0.28693692325473386,7.5,1.18
+3,Initiative 03,Product Innovation,181189.11,3.8,1.39,True,Strategic initiative focused on Market Expansion,919966.8758680684,181421.85672873622,0.6936716561665379,3.8,1.39
+4,Initiative 04,Process Optimization,157986.25,14.3,1.09,True,Strategic initiative focused on Market Expansion,255629.17979785393,186877.65546292477,0.9913902724663606,14.3,1.09
+5,Initiative 05,Process Optimization,122807.29,9.9,1.65,True,Strategic initiative focused on Cost Reduction,510691.6417500662,122434.06386045695,0.5452331629069003,9.9,1.65
+6,Initiative 06,Market Expansion,202963.22,4.2,1.78,False,Strategic initiative focused on Process Optimization,1318934.4004731432,214255.52252845067,0.6032813284435272,4.2,1.78
+7,Initiative 07,Product Innovation,84873.47,10.9,1.54,False,Strategic initiative focused on Product Innovation,330068.8812928365,94286.42055516632,0.6569717691972307,10.9,1.54
+8,Initiative 08,Product Innovation,123036.16,2.6,2.66,True,Strategic initiative focused on Digital Transformation,1922228.9939080055,124154.42098172255,0.5425825263954398,2.6,2.66
+9,Initiative 09,Product Innovation,141590.46,18.4,1.71,True,Strategic initiative focused on Cost Reduction,800838.1682465492,168709.93563366565,0.8369298091671158,18.4,1.71
+10,Initiative 10,Process Optimization,164017.5,6.7,1.56,True,Strategic initiative focused on Process Optimization,451376.0922476203,194973.20975945028,0.620669879631552,6.7,1.56
+11,Initiative 11,Cost Reduction,246293.99,13.9,2.09,True,Strategic initiative focused on Cost Reduction,473636.9337890226,240268.3308750568,0.7793834983561478,13.9,2.09
+12,Initiative 12,Product Innovation,99918.45,7.6,1.28,False,Strategic initiative focused on Infrastructure,395472.0025340698,104831.8949920749,0.5801178264565369,7.6,1.28
+13,Initiative 13,Infrastructure,178558.61,11.4,2.6,False,Strategic initiative focused on Process Optimization,155256.4510184291,176820.0728340095,0.5214648104448552,11.4,2.6
+14,Initiative 14,Process Optimization,198103.64,11.8,1.15,False,Strategic initiative focused on Process Optimization,122819.51263081837,195221.65762667276,0.254173862032645,11.8,1.15
+15,Initiative 15,Market Expansion,61612.6,5.3,2.97,True,Strategic initiative focused on Product Innovation,1294793.207098185,56133.15021977276,0.9011814973535428,5.3,2.97
+16,Initiative 16,Cost Reduction,201886.21,19.5,2.54,True,Strategic initiative focused on Process Optimization,530995.4387247048,218616.37894151267,0.5924680389830416,19.5,2.54
+17,Initiative 17,Infrastructure,92631.03,16.0,1.4,False,Strategic initiative focused on Cost Reduction,367356.1604708978,97337.029704325,0.3119111062399126,16.0,1.4
+18,Initiative 18,Infrastructure,66262.9,18.9,1.01,False,Strategic initiative focused on Process Optimization,32195.845995855703,60659.94940386087,0.22446508493285836,18.9,1.01
+19,Initiative 19,Market Expansion,287221.38,18.1,2.63,True,Strategic initiative focused on Product Innovation,1324744.978680988,282509.20859704807,0.7545357659129452,18.1,2.63
+20,Initiative 20,Cost Reduction,291408.01,12.8,2.41,False,Strategic initiative focused on Product Innovation,286591.11645742547,341669.9953141289,0.6065386171053695,12.8,2.41
